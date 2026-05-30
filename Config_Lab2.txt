@@ -1,0 +1,7 @@
+Run TestLibrary:
+-gui
+GUI:Utilities.ConsoleAgent();GlueStation1:Resource.ResourceAgent(GS1,GS1,TestResourceLibrary,GlueStation1);GlueStation2:Resource.ResourceAgent(GS2,GS2,TestResourceLibrary,GlueStation2);QualityControlStation1:Resource.ResourceAgent(QCS1,QCS1,TestResourceLibrary,QualityControlStation1);QualityControlStation2:Resource.ResourceAgent(QCS2,QCS2,TestResourceLibrary,QualityControlStation2);Operator:Resource.ResourceAgent(Operator,Operator,TestResourceLibrary,Source);Transport:Transport.TransportAgent(AGV,AGV,TestTransportLibrary);Order:Order.OrderAgent(0,0,0)
+
+-gui 
+GUI:Utilities.ConsoleAgent();GlueStation1:Resource.ResourceAgent(GS1,GS1,SimResourceLibrary,GlueStation1);GlueStation2:Resource.ResourceAgent(GS2,GS2,SimResourceLibrary,GlueStation2);QualityControlStation1:Resource.ResourceAgent(QCS1,QCS1,SimResourceLibrary,QualityControlStation1);QualityControlStation2:Resource.ResourceAgent(QCS2,QCS2,SimResourceLibrary,QualityControlStation2);Operator:Resource.ResourceAgent(Operator,Operator,SimResourceLibrary,Source);Transport:Transport.TransportAgent(AGV,AGV,SimTransportLibrary);Order:Order.OrderAgent(0,0,0)
+
