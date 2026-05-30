@@ -175,7 +175,7 @@ for split in ['train', 'val']:
 
 ## Step 5 — Train the Model
 
-This cell loads the pre-trained `yolov8s.pt` weights and fine-tunes them on the SRCIM defect dataset (transfer learning).
+This cell loads the pre-trained `yolov26s.pt` weights and fine-tunes them on the SRCIM defect dataset (transfer learning).
 
 ```python
 from ultralytics import YOLO

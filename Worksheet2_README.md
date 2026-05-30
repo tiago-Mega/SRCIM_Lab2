@@ -101,7 +101,7 @@ Start the Flask server before launching JADE:
 
 ```bash
 pip install flask ultralytics
-python api/app.py
+python inspection_pi/main.py
 ```
 
 ### Expected Request
